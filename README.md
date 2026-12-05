@@ -24,5 +24,5 @@ biological reasoning is reliable and safe.
 - 🤝 Mentors in computational biology or AI model evaluation
 
 ## Contact
-- 📫 [LinkedIn](www.linkedin.com/in/salma-zeidan-phd-4172ab1a7)
+- 📫 [LinkedIn]([https://www.linkedin.com/in/salma-zeidan-phd-4172ab1a7/])
 - ⚡ Fun fact: flat white is my go-to coffee, and my best ideas come after walks.
