@@ -1,17 +1,29 @@
-## Hi there 👋
+# Hi, I'm Salma 👋
 
-<!--
-**salmazeidan93/salmazeidan93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Molecular biologist (PhD) moving into AI for biology.** 10+ years of lab
+experience and 5 years of corporate R&D. I'm interested in how AI models can
+support diagnostics and healthcare research, and in testing whether their
+biological reasoning is reliable and safe.
 
-- 🔭 I’m currently working on reanalyzing my thesis data on Hedgehog signaling in Python & a benchmark of expert-written biology questions to
-  evaluate where LLMs fail. 
-- 🌱 I’m currently learning Pandas, scikit-learn, Biopython.
-- 👯 I’m looking to collaborate on lab protocols analysis - data analysis to answer hypothesis. 
-- 🤔 I’m looking for help with data to practice. if you're a mentor hola at me! 
-- 💬 Ask me about Protein engineering, confocal imaging, reporter assays.  
-- 🎓 My PhD theseis was about protein modifications and signalling pathway activation. 
-- 📫 salma.zeidan93@gmail.com
-- ⚡ Fun fact: flat white is my go to coffee. ideas after walks and at 3 am are usually my best. 
+## What I'm working on
+- 🔭 Reanalyzing my published Hedgehog signaling data in Python
+- 🔭 Building a benchmark of expert-written biology questions to see where
+  LLMs fail
 
+## What I'm learning
+- 🌱 Python: pandas, scikit-learn, Biopython
 
--->
+## Background
+- 🎓 PhD: how protein modifications shape signaling pathway activation
+- 🧬 Protein engineering, confocal imaging, reporter assays
+- 🧪 Expert evaluation of commercial LLMs as an AI data trainer: reviewing
+  reasoning and answer quality in biology
+
+## Looking for
+- 👯 Collaborations on analyzing lab protocols and data to test hypotheses
+- 🤝 Mentors in computational biology or AI model evaluation
+
+## Contact
+- 📫 [LinkedIn](add-your-link)
+- ⚡ Fun fact: flat white is my go-to coffee, and my best ideas come after
+  walks and at 3 am.
