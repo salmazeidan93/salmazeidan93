@@ -7,7 +7,7 @@ biological reasoning is reliable and safe.
 
 ## What I'm working on
 - 🔭 Reanalyzing my published Hedgehog signaling data in Python
-- 🔭 Building a benchmark of expert-written biology questions to see where
+- 🔭 (Planned) Building a benchmark of expert-written biology questions to see where
   LLMs fail
 
 ## What I'm learning
@@ -15,15 +15,14 @@ biological reasoning is reliable and safe.
 
 ## Background
 - 🎓 PhD: how protein modifications shape signaling pathway activation
-- 🧬 Protein engineering, confocal imaging, reporter assays
+- 🧬 Protein engineering, cell culture, confocal imaging, reporter assays
 - 🧪 Expert evaluation of commercial LLMs as an AI data trainer: reviewing
-  reasoning and answer quality in biology
+  reasoning and answer quality in biology.
 
 ## Looking for
-- 👯 Collaborations on analyzing lab protocols and data to test hypotheses
+- 👯 Collaborations on analyzing lab protocols and data to test hypotheses.
 - 🤝 Mentors in computational biology or AI model evaluation
 
 ## Contact
-- 📫 [LinkedIn](add-your-link)
-- ⚡ Fun fact: flat white is my go-to coffee, and my best ideas come after
-  walks and at 3 am.
+- 📫 [LinkedIn](www.linkedin.com/in/salma-zeidan-phd-4172ab1a7)
+- ⚡ Fun fact: flat white is my go-to coffee, and my best ideas come after walks.
